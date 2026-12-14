@@ -1,0 +1,26 @@
+{
+  "name": "Downtown Toronto Cost of Living",
+  "dataColors": ["#12263A", "#0E7C7B", "#E4572E", "#F2A93B", "#3E92CC", "#6C3483", "#4C956C", "#8A94A6"],
+  "background": "#FFFFFF",
+  "foreground": "#12263A",
+  "tableAccent": "#0E7C7B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontSize": 14, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#12263A" } } }],
+        "labels": [{ "fontSize": 10, "fontFamily": "Segoe UI" }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "fontSize": 28, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#12263A" } } }],
+        "categoryLabels": [{ "fontSize": 10, "fontFamily": "Segoe UI", "color": { "solid": { "color": "#5A6B7C" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontSize": 11, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#12263A" } } }]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+grocery_price_key,item,month_key,period_label,price_cad,source_name,notes
+1,Bananas,202501,Jan 2025,1.77,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+2,Bananas,202601,Jan 2026,1.79,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+3,Bread,202501,Jan 2025,3.82,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+4,Bread,202601,Jan 2026,4.03,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+5,Butter,202501,Jan 2025,5.81,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+6,Butter,202601,Jan 2026,5.52,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+7,Carrots,202501,Jan 2025,3.19,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+8,Carrots,202601,Jan 2026,2.94,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+9,Cheese,202501,Jan 2025,6.29,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+10,Cheese,202601,Jan 2026,6.73,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+11,Coffee,202501,Jan 2025,7.03,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+12,Coffee,202601,Jan 2026,9.73,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+13,Eggs (1 dozen),202501,Jan 2025,4.51,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+14,Eggs (1 dozen),202601,Jan 2026,4.07,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+15,Ground beef,202501,Jan 2025,12.51,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+16,Ground beef,202601,Jan 2026,14.57,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+17,Milk,202501,Jan 2025,8.18,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+18,Milk,202601,Jan 2026,8.3,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+19,Onions,202501,Jan 2025,5.06,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+20,Onions,202601,Jan 2026,4.62,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+21,Pasta,202501,Jan 2025,2.91,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+22,Pasta,202601,Jan 2026,3.09,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+23,Potatoes,202501,Jan 2025,4.71,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+24,Potatoes,202601,Jan 2026,4.58,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+25,Tomatoes,202501,Jan 2025,7.12,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+26,Tomatoes,202601,Jan 2026,7.08,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+27,Vegetable oil,202501,Jan 2025,9.15,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+28,Vegetable oil,202601,Jan 2026,8.77,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+29,Whole chicken,202501,Jan 2025,5.2,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation
+30,Whole chicken,202601,Jan 2026,6.05,Statistics Canada table 18-10-0002-01,National median price via Renardo Cuisine compilation

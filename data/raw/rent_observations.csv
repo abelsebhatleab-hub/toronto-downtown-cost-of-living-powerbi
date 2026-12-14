@@ -1,0 +1,30 @@
+area,area_type,is_downtown,category,subcategory,item,period_start,period_label,monthly_cost_cad,cost_low_cad,cost_high_cad,basis,source_name,notes
+Bay Street Corridor,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2458,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade b (very good)
+Waterfront Communities-The Island,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2484,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade a (excellent)
+Church-Yonge Corridor,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,1943,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade a (excellent)
+Kensington-Chinatown,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,1859,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade c (good)
+Cabbagetown-South St. James Town,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,1862,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade b (very good)
+Moss Park/Regent Park,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2049,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade b (very good)
+North St. James Town,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,1688,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade a (excellent)
+Rosedale,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2008,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade b (very good)
+University/Annex,Downtown neighbourhood,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2039,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Reliability grade c (good)
+Toronto Central,Downtown zone,Yes,Housing,Rent,Studio,2026-10-01,Oct 2026,1565,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,All Toronto Central neighbourhoods combined
+Toronto Central,Downtown zone,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2004,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,All Toronto Central neighbourhoods combined
+Toronto Central,Downtown zone,Yes,Housing,Rent,2 bedroom,2026-10-01,Oct 2026,2708,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,All Toronto Central neighbourhoods combined
+Toronto Central,Downtown zone,Yes,Housing,Rent,1 bedroom,2025-10-01,Oct 2025,2042,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Historical series
+Toronto Central,Downtown zone,Yes,Housing,Rent,1 bedroom,2024-10-01,Oct 2024,1968,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto Central,Historical series
+Toronto CMA,Metro area,No,Housing,Rent,1 bedroom,2025-10-01,Oct 2025,1761,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto CMA,Median was 1780
+Toronto CMA,Metro area,No,Housing,Rent,Studio,2025-10-01,Oct 2025,1491,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto CMA,
+Toronto CMA,Metro area,No,Housing,Rent,2 bedroom,2025-10-01,Oct 2025,2045,,,Average rent - purpose-built rental - sitting tenants,CMHC Rental Market Survey Toronto CMA,
+Downtown Toronto,Downtown zone,Yes,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,2083,,,Average asking rent - unfurnished - all home types,liv.rent Ontario Rent Report,New-lease asking rent not sitting-tenant rent
+Downtown Toronto,Downtown zone,Yes,Housing,Rent,2 bedroom,2026-10-01,Oct 2026,2825,,,Average asking rent - unfurnished - all home types,liv.rent Ontario Rent Report,New-lease asking rent not sitting-tenant rent
+City of Toronto,City,No,Housing,Rent,1 bedroom,2026-10-01,Oct 2026,1969,,,Average asking rent - unfurnished - all home types,liv.rent Ontario Rent Report,Down 3.7 percent from 2044 in Oct 2025
+Toronto,City,No,Housing,Rent,1 bedroom,2025-11-01,Nov 2025,2222,,,Average asking rent - apartments and condos,Rentals.ca / Urbanation National Rent Report,
+Toronto CMA,Metro area,No,Housing,Rent,1 bedroom,2026-04-01,Q2 2026,2090,,,Average asking rent,Statistics Canada table 46-10-0092-01,Down 2.8 percent year over year; via WealthNorth summary verified against StatCan
+Downtown core (TRREB C01),Downtown district,Yes,Housing,Rent,1 bedroom condo,2026-04-01,Q2 2026,2475,,,Average leased rent - condo apartments on MLS,TRREB Rental Market Report Q2 2026,Via secondary summary of TRREB report
+Downtown (TRREB C08),Downtown district,Yes,Housing,Rent,1 bedroom condo,2026-04-01,Q2 2026,2269,,,Average leased rent - condo apartments on MLS,TRREB Rental Market Report Q2 2026,Via secondary summary of TRREB report
+City of Toronto,City,No,Housing,Rent,1 bedroom condo,2026-04-01,Q2 2026,2316,,,Average leased rent - condo apartments on MLS,TRREB Rental Market Report Q2 2026,Via secondary summary of TRREB report
+Downtown Toronto,Downtown zone,Yes,Housing,Rent,Room in a shared house,2025-04-01,Apr 2025,,1100,1500,Listing range,Moving2Canada shared-room guide,Range only - no single average published
+Downtown Toronto,Downtown zone,Yes,Housing,Rent,Shared room (2BR split),2026-01-01,2026,,1100,1500,Per-person range,CanadaSmarts Canada Student Costs 2026,Range only - no single average published
+Toronto CMA,Metro area,No,Housing,Rent,Room in a shared unit,2026-04-01,Q2 2026,840,,,Average asking rent,Statistics Canada table 46-10-0092-01,Via WealthNorth summary verified against StatCan
+Outer boroughs,Outer Toronto,No,Housing,Rent,Shared room,2026-01-01,2026,,850,1050,Per-person range - Scarborough/Etobicoke/North York,CanadaSmarts Canada Student Costs 2026,Range only

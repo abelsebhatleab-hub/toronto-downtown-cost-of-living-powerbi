@@ -1,0 +1,15 @@
+area,area_type,is_downtown,category,subcategory,item,period_start,period_label,monthly_cost_cad,cost_low_cad,cost_high_cad,basis,source_name,notes
+Canada,Country,No,Food,Groceries,Groceries - one-person household,2023-01-01,2023,383,,,Food from stores - annual 4595 divided by 12,Statistics Canada Survey of Household Spending 2023,Canada-wide not Toronto-specific; via WealthNorth verified against StatCan
+Canada,Country,No,Food,Groceries,Groceries - per person,2026-01-01,2026,,310,320,Price-updated estimate,Remitbee average grocery cost 2026,2023 StatCan spending adjusted for grocery inflation
+Toronto,City,No,Food,Groceries,Groceries - single person,2025-12-01,Dec 2025,,350,550,Guide estimate range,Expat.com Toronto guide,Toronto-wide guide estimate
+Toronto,City,No,Utilities,Utilities,Basic utilities - 85 m2 apartment,2026-12-01,5 Dec 2026,165.08,130,350,Crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Utilities,Internet,Broadband internet unlimited 60 Mbps+,2026-12-01,5 Dec 2026,70.83,50,110.83,Crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Utilities,Mobile,Mobile phone plan with 10GB+ data,2026-12-01,5 Dec 2026,45.16,30,70,Crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Transport,TTC,TTC adult fare (PRESTO or tap),2026-09-01,Sep 2026,3.30,,,Per ride,TTC fares and passes official page,Single fare not monthly cost
+Toronto,City,No,Transport,TTC,TTC monthly fare cap (47 paid fares),2026-09-01,From 1 Sep 2026,155.10,,,Maximum monthly adult fare spend - 47 x 3.30,TTC fares and passes official page,Most monthly passes discontinued 31 Aug 2026; cap replaces them
+Toronto,City,No,Transport,TTC,TTC Adult 12-Month Pass,2026-09-01,Sep 2026,143,,,Per month on 12-month PRESTO contract,TTC fares and passes official page,Still sold after fare capping launch
+Toronto,City,No,Transport,TTC,TTC Post-Secondary Monthly Pass,2026-09-01,Sep 2026,128.15,,,Per month,TTC fares and passes official page,Requires TTC Post-Secondary Photo ID
+Toronto,City,No,Food,Eating out,Meal at an inexpensive restaurant,2026-12-01,5 Dec 2026,25,18,40,Per meal - crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Food,Eating out,Fast-food combo meal,2026-12-01,5 Dec 2026,15,15,17,Per meal - crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Food,Eating out,Cappuccino (regular),2026-12-01,5 Dec 2026,5.86,3,8,Per drink - crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific
+Toronto,City,No,Food,Eating out,Meal for two - mid-range three courses,2026-12-01,5 Dec 2026,110,70,160,Per meal for two - crowdsourced average and range,Numbeo Toronto,Toronto-wide crowdsourced - not downtown-specific

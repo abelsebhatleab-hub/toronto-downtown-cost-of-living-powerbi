@@ -1,0 +1,6 @@
+scenario_key,scenario_name,area_label,scenario_notes
+1,Downtown shared room,Downtown Toronto,"Room in a shared house; utilities/internet excluded (often included in room rent, varies by listing)"
+2,Downtown solo 1-bedroom (asking rent),Downtown Toronto,New lease at downtown average asking rent
+3,"Downtown solo 1-bedroom condo (leased, C01)",Downtown core (TRREB C01),Condo leased through MLS in the downtown core district
+4,Toronto Central solo 1-bedroom (sitting tenant),Toronto Central,Purpose-built rental at sitting-tenant average rent
+5,City of Toronto solo 1-bedroom (asking rent),City of Toronto,"Comparison: city-wide average asking rent, same non-rent lines"

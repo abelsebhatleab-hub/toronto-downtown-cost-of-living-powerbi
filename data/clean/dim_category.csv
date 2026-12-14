@@ -1,0 +1,23 @@
+category_key,category,subcategory,item
+1,Food,Eating out,Cappuccino (regular)
+2,Food,Eating out,Fast-food combo meal
+3,Food,Eating out,Meal at an inexpensive restaurant
+4,Food,Eating out,Meal for two - mid-range three courses
+5,Food,Groceries,Groceries - one-person household
+6,Food,Groceries,Groceries - per person
+7,Food,Groceries,Groceries - single person
+8,Housing,Rent,1 bedroom
+9,Housing,Rent,1 bedroom condo
+10,Housing,Rent,2 bedroom
+11,Housing,Rent,Room in a shared house
+12,Housing,Rent,Room in a shared unit
+13,Housing,Rent,Shared room
+14,Housing,Rent,Shared room (2BR split)
+15,Housing,Rent,Studio
+16,Transport,TTC,TTC Adult 12-Month Pass
+17,Transport,TTC,TTC Post-Secondary Monthly Pass
+18,Transport,TTC,TTC adult fare (PRESTO or tap)
+19,Transport,TTC,TTC monthly fare cap (47 paid fares)
+20,Utilities,Internet,Broadband internet unlimited 60 Mbps+
+21,Utilities,Mobile,Mobile phone plan with 10GB+ data
+22,Utilities,Utilities,Basic utilities - 85 m2 apartment

@@ -1,0 +1,29 @@
+scenario_line_key,scenario_key,category,line_item,monthly_cost_cad,basis
+1,1,Housing,Shared room rent (range midpoint),1300.0,"Midpoint of $1,100-$1,500 downtown shared-room range (Moving2Canada Apr 2025; CanadaSmarts 2026)"
+2,1,Food,Groceries,383.0,"Statistics Canada Survey of Household Spending 2023, one-person household (Canada-wide)"
+3,1,Transport,TTC (monthly fare cap),155.1,TTC: 47 paid fares x $3.30 cap from 1 Sep 2026 (maximum monthly spend)
+4,1,Food,Eating out (4 inexpensive meals),100.0,ASSUMPTION: 4 meals/month x $25 Numbeo Toronto average inexpensive-restaurant meal
+5,2,Housing,1-bedroom rent (asking),2083.0,liv.rent Oct 2026 downtown unfurnished 1-bedroom average asking rent
+6,2,Food,Groceries,383.0,"Statistics Canada Survey of Household Spending 2023, one-person household (Canada-wide)"
+7,2,Utilities,Basic utilities (85 m2),165.08,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+8,2,Utilities,Broadband internet,70.83,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+9,2,Transport,TTC (monthly fare cap),155.1,TTC: 47 paid fares x $3.30 cap from 1 Sep 2026 (maximum monthly spend)
+10,2,Food,Eating out (4 inexpensive meals),100.0,ASSUMPTION: 4 meals/month x $25 Numbeo Toronto average inexpensive-restaurant meal
+11,3,Housing,1-bedroom condo rent (leased),2475.0,"TRREB Q2 2026 average leased condo 1-bedroom, district C01"
+12,3,Food,Groceries,383.0,"Statistics Canada Survey of Household Spending 2023, one-person household (Canada-wide)"
+13,3,Utilities,Basic utilities (85 m2),165.08,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+14,3,Utilities,Broadband internet,70.83,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+15,3,Transport,TTC (monthly fare cap),155.1,TTC: 47 paid fares x $3.30 cap from 1 Sep 2026 (maximum monthly spend)
+16,3,Food,Eating out (4 inexpensive meals),100.0,ASSUMPTION: 4 meals/month x $25 Numbeo Toronto average inexpensive-restaurant meal
+17,4,Housing,1-bedroom rent (sitting tenant),2004.0,CMHC Oct 2026 Toronto Central average 1-bedroom rent
+18,4,Food,Groceries,383.0,"Statistics Canada Survey of Household Spending 2023, one-person household (Canada-wide)"
+19,4,Utilities,Basic utilities (85 m2),165.08,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+20,4,Utilities,Broadband internet,70.83,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+21,4,Transport,TTC (monthly fare cap),155.1,TTC: 47 paid fares x $3.30 cap from 1 Sep 2026 (maximum monthly spend)
+22,4,Food,Eating out (4 inexpensive meals),100.0,ASSUMPTION: 4 meals/month x $25 Numbeo Toronto average inexpensive-restaurant meal
+23,5,Housing,1-bedroom rent (asking),1969.0,liv.rent Oct 2026 City of Toronto unfurnished 1-bedroom average asking rent
+24,5,Food,Groceries,383.0,"Statistics Canada Survey of Household Spending 2023, one-person household (Canada-wide)"
+25,5,Utilities,Basic utilities (85 m2),165.08,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+26,5,Utilities,Broadband internet,70.83,"Numbeo Toronto average, 5 Dec 2026 (city-wide, crowdsourced)"
+27,5,Transport,TTC (monthly fare cap),155.1,TTC: 47 paid fares x $3.30 cap from 1 Sep 2026 (maximum monthly spend)
+28,5,Food,Eating out (4 inexpensive meals),100.0,ASSUMPTION: 4 meals/month x $25 Numbeo Toronto average inexpensive-restaurant meal

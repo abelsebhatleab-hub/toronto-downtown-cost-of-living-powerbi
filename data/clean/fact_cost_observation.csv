@@ -1,0 +1,44 @@
+observation_key,area_key,category_key,month_key,source_key,period_label,monthly_cost_cad,cost_low_cad,cost_high_cad,cost_midpoint_cad,basis,notes
+1,14,5,202301,9,2023,383.0,,,383.0,Food from stores - annual 4595 divided by 12,Canada-wide not Toronto-specific; via WealthNorth verified against StatCan
+2,11,8,202410,2,Oct 2024,1968.0,,,1968.0,Average rent - purpose-built rental - sitting tenants,Historical series
+3,5,11,202504,5,Apr 2025,,1100.0,1500.0,1300.0,Listing range,Range only - no single average published
+4,18,8,202510,1,Oct 2025,1761.0,,,1761.0,Average rent - purpose-built rental - sitting tenants,Median was 1780
+5,18,10,202510,1,Oct 2025,2045.0,,,2045.0,Average rent - purpose-built rental - sitting tenants,
+6,18,15,202510,1,Oct 2025,1491.0,,,1491.0,Average rent - purpose-built rental - sitting tenants,
+7,11,8,202510,2,Oct 2025,2042.0,,,2042.0,Average rent - purpose-built rental - sitting tenants,Historical series
+8,17,8,202511,8,Nov 2025,2222.0,,,2222.0,Average asking rent - apartments and condos,
+9,17,7,202512,4,Dec 2025,,350.0,550.0,450.0,Guide estimate range,Toronto-wide guide estimate
+10,14,6,202601,7,2026,,310.0,320.0,315.0,Price-updated estimate,2023 StatCan spending adjusted for grocery inflation
+11,5,14,202601,3,2026,,1100.0,1500.0,1300.0,Per-person range,Range only - no single average published
+12,16,13,202601,3,2026,,850.0,1050.0,950.0,Per-person range - Scarborough/Etobicoke/North York,Range only
+13,15,9,202604,11,Q2 2026,2316.0,,,2316.0,Average leased rent - condo apartments on MLS,Via secondary summary of TRREB report
+14,4,9,202604,11,Q2 2026,2269.0,,,2269.0,Average leased rent - condo apartments on MLS,Via secondary summary of TRREB report
+15,6,9,202604,11,Q2 2026,2475.0,,,2475.0,Average leased rent - condo apartments on MLS,Via secondary summary of TRREB report
+16,18,8,202604,10,Q2 2026,2090.0,,,2090.0,Average asking rent,Down 2.8 percent year over year; via WealthNorth summary verified against StatCan
+17,18,12,202604,10,Q2 2026,840.0,,,840.0,Average asking rent,Via WealthNorth summary verified against StatCan
+18,17,16,202609,12,Sep 2026,143.0,,,143.0,Per month on 12-month PRESTO contract,Still sold after fare capping launch
+19,17,17,202609,12,Sep 2026,128.15,,,128.15,Per month,Requires TTC Post-Secondary Photo ID
+20,17,18,202609,12,Sep 2026,3.3,,,3.3,Per ride,Single fare not monthly cost
+21,17,19,202609,12,From 1 Sep 2026,155.1,,,155.1,Maximum monthly adult fare spend - 47 x 3.30,Most monthly passes discontinued 31 Aug 2026; cap replaces them
+22,1,8,202610,2,Oct 2026,2458.0,,,2458.0,Average rent - purpose-built rental - sitting tenants,Reliability grade b (very good)
+23,2,8,202610,2,Oct 2026,1862.0,,,1862.0,Average rent - purpose-built rental - sitting tenants,Reliability grade b (very good)
+24,3,8,202610,2,Oct 2026,1943.0,,,1943.0,Average rent - purpose-built rental - sitting tenants,Reliability grade a (excellent)
+25,15,8,202610,13,Oct 2026,1969.0,,,1969.0,Average asking rent - unfurnished - all home types,Down 3.7 percent from 2044 in Oct 2025
+26,5,8,202610,13,Oct 2026,2083.0,,,2083.0,Average asking rent - unfurnished - all home types,New-lease asking rent not sitting-tenant rent
+27,5,10,202610,13,Oct 2026,2825.0,,,2825.0,Average asking rent - unfurnished - all home types,New-lease asking rent not sitting-tenant rent
+28,7,8,202610,2,Oct 2026,1859.0,,,1859.0,Average rent - purpose-built rental - sitting tenants,Reliability grade c (good)
+29,8,8,202610,2,Oct 2026,2049.0,,,2049.0,Average rent - purpose-built rental - sitting tenants,Reliability grade b (very good)
+30,9,8,202610,2,Oct 2026,1688.0,,,1688.0,Average rent - purpose-built rental - sitting tenants,Reliability grade a (excellent)
+31,10,8,202610,2,Oct 2026,2008.0,,,2008.0,Average rent - purpose-built rental - sitting tenants,Reliability grade b (very good)
+32,11,8,202610,2,Oct 2026,2004.0,,,2004.0,Average rent - purpose-built rental - sitting tenants,All Toronto Central neighbourhoods combined
+33,11,10,202610,2,Oct 2026,2708.0,,,2708.0,Average rent - purpose-built rental - sitting tenants,All Toronto Central neighbourhoods combined
+34,11,15,202610,2,Oct 2026,1565.0,,,1565.0,Average rent - purpose-built rental - sitting tenants,All Toronto Central neighbourhoods combined
+35,12,8,202610,2,Oct 2026,2039.0,,,2039.0,Average rent - purpose-built rental - sitting tenants,Reliability grade c (good)
+36,13,8,202610,2,Oct 2026,2484.0,,,2484.0,Average rent - purpose-built rental - sitting tenants,Reliability grade a (excellent)
+37,17,1,202612,6,5 Dec 2026,5.86,3.0,8.0,5.86,Per drink - crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+38,17,2,202612,6,5 Dec 2026,15.0,15.0,17.0,15.0,Per meal - crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+39,17,3,202612,6,5 Dec 2026,25.0,18.0,40.0,25.0,Per meal - crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+40,17,4,202612,6,5 Dec 2026,110.0,70.0,160.0,110.0,Per meal for two - crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+41,17,22,202612,6,5 Dec 2026,165.08,130.0,350.0,165.08,Crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+42,17,20,202612,6,5 Dec 2026,70.83,50.0,110.83,70.83,Crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific
+43,17,21,202612,6,5 Dec 2026,45.16,30.0,70.0,45.16,Crowdsourced average and range,Toronto-wide crowdsourced - not downtown-specific

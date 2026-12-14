@@ -1,0 +1,150 @@
+// ============================================================
+// DAX measures — Cost of Living in Downtown Toronto (Power BI)
+// Table/column names match data/clean/*.csv exactly.
+// Create a measures table (Home > Enter data, name it "_Measures")
+// and add each measure below. Format currency measures as
+// $#,##0 and share/premium measures as percentages.
+// ============================================================
+
+// ---------- Scenario budgets (fact_scenario_cost) ----------
+
+Scenario Monthly Total =
+SUM ( fact_scenario_cost[monthly_cost_cad] )
+
+Scenario Annual Total =
+[Scenario Monthly Total] * 12
+
+Category Share % =
+DIVIDE (
+    [Scenario Monthly Total],
+    CALCULATE ( [Scenario Monthly Total], ALL ( fact_scenario_cost[category] ) )
+)
+
+Rent Share % =
+DIVIDE (
+    CALCULATE (
+        [Scenario Monthly Total],
+        fact_scenario_cost[category] = "Housing"
+    ),
+    [Scenario Monthly Total]
+)
+
+Cheapest Scenario Total =
+MINX (
+    ALL ( dim_scenario[scenario_name] ),
+    CALCULATE ( [Scenario Monthly Total] )
+)
+
+Vs Cheapest Scenario $ =
+[Scenario Monthly Total] - [Cheapest Scenario Total]
+
+Vs Cheapest Scenario % =
+DIVIDE ( [Vs Cheapest Scenario $], [Cheapest Scenario Total] )
+
+// ---------- Rent observations (fact_cost_observation) ----------
+
+Observed Monthly Cost =
+AVERAGE ( fact_cost_observation[monthly_cost_cad] )
+
+Downtown 1BR Asking Rent (Oct 2026) =
+CALCULATE (
+    AVERAGE ( fact_cost_observation[monthly_cost_cad] ),
+    dim_area[area] = "Downtown Toronto",
+    dim_category[item] = "1 bedroom",
+    dim_month[month_key] = 202610,
+    dim_source[source_name] = "liv.rent Ontario Rent Report"
+)
+
+City 1BR Asking Rent (Oct 2026) =
+CALCULATE (
+    AVERAGE ( fact_cost_observation[monthly_cost_cad] ),
+    dim_area[area] = "City of Toronto",
+    dim_category[item] = "1 bedroom",
+    dim_month[month_key] = 202610,
+    dim_source[source_name] = "liv.rent Ontario Rent Report"
+)
+
+Downtown Asking Premium $ =
+[Downtown 1BR Asking Rent (Oct 2026)] - [City 1BR Asking Rent (Oct 2026)]
+
+Downtown Asking Premium % =
+DIVIDE ( [Downtown Asking Premium $], [City 1BR Asking Rent (Oct 2026)] )
+
+Toronto Central 1BR Sitting Rent (Oct 2025) =
+CALCULATE (
+    AVERAGE ( fact_cost_observation[monthly_cost_cad] ),
+    dim_area[area] = "Toronto Central",
+    dim_category[item] = "1 bedroom",
+    dim_month[month_key] = 202510,
+    dim_source[source_name] = "CMHC Rental Market Survey Toronto Central"
+)
+
+Toronto CMA 1BR Sitting Rent (Oct 2025) =
+CALCULATE (
+    AVERAGE ( fact_cost_observation[monthly_cost_cad] ),
+    dim_area[area] = "Toronto CMA",
+    dim_category[item] = "1 bedroom",
+    dim_month[month_key] = 202510,
+    dim_source[source_name] = "CMHC Rental Market Survey Toronto CMA"
+)
+
+Downtown Sitting Premium $ =
+[Toronto Central 1BR Sitting Rent (Oct 2025)]
+    - [Toronto CMA 1BR Sitting Rent (Oct 2025)]
+
+Downtown Sitting Premium % =
+DIVIDE (
+    [Downtown Sitting Premium $],
+    [Toronto CMA 1BR Sitting Rent (Oct 2025)]
+)
+
+// Spread between the priciest and cheapest downtown neighbourhood
+// (CMHC Oct 2026, 1-bedroom sitting rents). Use on a card with no
+// area slicer selection, or it reflects the selected neighbourhoods.
+Neighbourhood Rent Spread $ =
+VAR NeighbourhoodRents =
+    CALCULATETABLE (
+        fact_cost_observation,
+        dim_area[area_type] = "Downtown neighbourhood",
+        dim_category[item] = "1 bedroom",
+        dim_month[month_key] = 202610
+    )
+RETURN
+    MAXX ( NeighbourhoodRents, fact_cost_observation[monthly_cost_cad] )
+        - MINX ( NeighbourhoodRents, fact_cost_observation[monthly_cost_cad] )
+
+// ---------- Grocery basket (fact_grocery_price) ----------
+
+Grocery Basket Total =
+SUM ( fact_grocery_price[price_cad] )
+
+Grocery Basket Jan 2025 =
+CALCULATE ( [Grocery Basket Total], fact_grocery_price[month_key] = 202501 )
+
+Grocery Basket Jan 2026 =
+CALCULATE ( [Grocery Basket Total], fact_grocery_price[month_key] = 202601 )
+
+Grocery Basket Change % =
+DIVIDE (
+    [Grocery Basket Jan 2026] - [Grocery Basket Jan 2025],
+    [Grocery Basket Jan 2025]
+)
+
+// ---------- What-if: eating out ----------
+// 1) Modelling > New parameter > Numeric range:
+//    Name: Meals Out per Month, Min 0, Max 20, Increment 1, Default 4.
+//    Power BI creates the disconnected table 'Meals Out per Month'
+//    with a slicer. Keep "Add slicer to this page" checked.
+// 2) Add these two measures. The $25 is Numbeo's Toronto average
+//    inexpensive-restaurant meal (5 Dec 2026, city-wide).
+
+Eating Out What-If $ =
+'Meals Out per Month'[Meals Out per Month Value] * 25
+
+Scenario Total With What-If Eating Out =
+[Scenario Monthly Total]
+    - CALCULATE (
+        [Scenario Monthly Total],
+        fact_scenario_cost[line_item] = "Eating out (4 inexpensive meals)"
+    )
+    + [Eating Out What-If $]

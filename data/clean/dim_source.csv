@@ -1,0 +1,14 @@
+source_key,source_name,source_type,geography_scope,source_url,accessed_date
+1,CMHC Rental Market Survey Toronto CMA,Official survey,Toronto CMA,https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2270&CategoryLevel1=Primary+Rental+Market&CategoryLevel2=Average+Rent+%28%24%29&ColumnField=2&RowField=TIMESERIES,2026-12-14
+2,CMHC Rental Market Survey Toronto Central,Official survey,Toronto Central (downtown zone),https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableCategory?geographyType=SurveyZone&geographyId=227001&categoryLevel1=Primary%20Rental%20Market&categoryLevel2=Average%20Rent%20%28%24%29,2026-12-14
+3,CanadaSmarts Canada Student Costs 2026,Guide,Downtown Toronto / outer boroughs,https://canadasmarts.com/rent-prices-canada-students-2026/,2026-12-14
+4,Expat.com Toronto guide,Guide,Toronto,https://www.expat.com/en/guide/north-america/canada/toronto/,2026-12-14
+5,Moving2Canada shared-room guide,Guide (listings-based),Downtown Toronto,https://moving2canada.com/living/accommodation/cost-rent-room-shared-house-canada/,2026-12-14
+6,Numbeo Toronto,Crowdsourced,"Toronto (city-wide, not downtown-specific)",https://www.numbeo.com/cost-of-living/in/Toronto,2026-12-14
+7,Remitbee average grocery cost 2026,Guide (StatCan-based),Canada,https://www.remitbee.com/blog/immigration/visiting-canada/average-grocery-cost-canada,2026-12-14
+8,Rentals.ca / Urbanation National Rent Report,Listings report,Toronto,https://tawasulnews.com/en/story/rentals-ca-canada-average-rent-2074-ottawa-2157-nov-2025,2026-12-14
+9,Statistics Canada Survey of Household Spending 2023,Official statistics,Canada,https://wealthnorth.ca/personal-finance/cost-of-living/average-grocery-bill-canada/,2026-12-14
+10,Statistics Canada table 46-10-0092-01,Official statistics,Toronto CMA,https://wealthnorth.ca/personal-finance/cost-of-living/cost-of-living-toronto/,2026-12-14
+11,TRREB Rental Market Report Q2 2026,Industry report (via secondary summary),Toronto districts,https://www.jatindua.com/average-rent-toronto-2027/,2026-12-14
+12,TTC fares and passes official page,Official fares,Toronto,https://pw.ttc.ca/Fares-and-passes,2026-12-14
+13,liv.rent Ontario Rent Report,Listings report,Downtown Toronto / City of Toronto,http://liv.rent/blog/renters/buy-or-rent-condo-townhouse-house-toronto/,2026-12-14

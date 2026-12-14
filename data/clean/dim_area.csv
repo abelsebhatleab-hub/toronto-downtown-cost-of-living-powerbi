@@ -1,0 +1,19 @@
+area_key,area,area_type,is_downtown
+1,Bay Street Corridor,Downtown neighbourhood,Yes
+2,Cabbagetown-South St. James Town,Downtown neighbourhood,Yes
+3,Church-Yonge Corridor,Downtown neighbourhood,Yes
+4,Downtown (TRREB C08),Downtown district,Yes
+5,Downtown Toronto,Downtown zone,Yes
+6,Downtown core (TRREB C01),Downtown district,Yes
+7,Kensington-Chinatown,Downtown neighbourhood,Yes
+8,Moss Park/Regent Park,Downtown neighbourhood,Yes
+9,North St. James Town,Downtown neighbourhood,Yes
+10,Rosedale,Downtown neighbourhood,Yes
+11,Toronto Central,Downtown zone,Yes
+12,University/Annex,Downtown neighbourhood,Yes
+13,Waterfront Communities-The Island,Downtown neighbourhood,Yes
+14,Canada,Country,No
+15,City of Toronto,City,No
+16,Outer boroughs,Outer Toronto,No
+17,Toronto,City,No
+18,Toronto CMA,Metro area,No
